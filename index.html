@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link href="./style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500&display=swap" rel="stylesheet">
+    <title>ストップウォッチ</title>
+  </head>
+  <body>
+    <div id="stopwatch-wrapper">
+      <div id="stopwatch">
+        <span id="seconds">0</span><span id="precise">.0000</span>
+      </div>
+    </div>
+    <button id="start">
+      <span>スタート</span><br>
+      <span class="info">spacebar<!--␣--></span>
+    </button>
+    <div id="control-panel">
+      <button id="pause-resume" class="hidden">
+        <span>一時停止</span><br>
+        <span class="info">spacebar<!--␣--></span>
+      </button>
+      <button id="reset" class="hidden">
+        <span>リセット</span><br>
+        <span class="info">ESC</span>
+      </button>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

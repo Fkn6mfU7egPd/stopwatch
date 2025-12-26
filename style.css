@@ -1,3 +1,49 @@
+@media (prefers-color-scheme: light) {
+  body {
+    background: white;
+  }
+
+  #seconds {
+    color: black;
+  }
+
+  #precise {
+    color: gray;
+  }
+
+  button {
+    border: 3px black solid;
+    background: #f0f0f0;
+  }
+
+  span {
+    color: black;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: black;
+  }
+
+  #seconds {
+    color: #a0a0a0;
+  }
+
+  #precise {
+    color: #404040;
+  }
+
+  button {
+    border: 3px gray solid;
+    background: #202020;
+  }
+
+  span {
+    color: #a0a0a0;
+  }
+}
+
 body {
   margin: 0;
   height: 100vh;
@@ -16,7 +62,6 @@ body {
 
 #precise {
   font-size: 0.5em;
-  color: gray;
 }
 
 #control-panel {
@@ -28,7 +73,6 @@ button {
   font-family: "M Plus Rounded 1c", sans-serif;
   font-weight: 400;
   border-radius: 16px;
-  border: 3px black solid;
   margin: 4px;
   width: 256px;
   :first-child {
